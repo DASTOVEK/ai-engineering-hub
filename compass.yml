@@ -1,0 +1,13 @@
+name: ai-engineering-hub
+id: ari:cloud:compass:a5fd7e86-1037-4957-88e1-656b1179d617:component/30307f94-33fc-4613-b40d-651fee166c5e/82c947f1-ad46-4033-a200-8394455f170a
+description: In-depth tutorials on LLMs, RAGs and real-world AI agent applications.
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links: []
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
